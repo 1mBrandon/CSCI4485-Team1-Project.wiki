@@ -1,4 +1,5 @@
 Welcome to the CSCI4485-Team1-Project page!
+For Software Engineering Fall 2020 
 
 This is a web application for an upcoming personal trainer to use in order to manage his clients in a more efficient manner.
 
